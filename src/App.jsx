@@ -14,7 +14,7 @@ import LiveEditorDrawer from './components/LiveEditorDrawer';
 import AtsPrintView from './components/AtsPrintView';
 import { Sparkles, Edit3, ArrowUp, Printer } from 'lucide-react';
 
-const STORAGE_KEY = "karan_manjhi_live_resume_v3";
+const STORAGE_KEY = "karan_manjhi_live_resume_v4";
 
 export default function App() {
   const [resumeData, setResumeData] = useState(() => {

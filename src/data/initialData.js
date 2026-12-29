@@ -4,7 +4,7 @@ export const initialResumeData = {
     title: "BCA (Hons. with Research) Student | C++ & Web Developer",
     tagline: "Building practical software, web applications, and hackathon solutions while growing in the IT industry.",
     bio: "To obtain a responsible position in a reputed organization where I can utilize my technical knowledge, programming skills, and problem-solving abilities. I aim to enhance my professional skills, gain practical experience, and contribute to organizational growth while building a successful career in the IT industry.",
-    avatar: "/assets/karan-profile.jpg",
+    avatar: "/assets/karan-profile.jpg?v=2",
     email: "manjhikaran92@gmail.com",
     phone: "+91-8409679821",
     location: "Ranchi, Jharkhand, India",
